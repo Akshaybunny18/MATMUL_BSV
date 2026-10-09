@@ -1,0 +1,19 @@
+# bsc / Bluesim build output
+build_bsim/
+*.bexe
+*.bexe.so
+*.bo
+*.ba
+.area-delay-*/
+
+# LaTeX intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+
+explain.md
